@@ -1,0 +1,28 @@
+{
+  "products": [
+    { "id": 1, "title": "Kablosuz Kulaklık", "category": "Elektronik", "price": 1499.90, "rating": 4.6, "stock": 35,
+      "description": "Aktif gürültü engelleme özellikli, 30 saat pil ömrüne sahip kulak üstü kablosuz kulaklık. Hızlı şarj ile 10 dakikada 3 saat kullanım." },
+    { "id": 2, "title": "Akıllı Saat", "category": "Elektronik", "price": 3299.00, "rating": 4.4, "stock": 12,
+      "description": "Nabız, uyku ve adım takibi yapan, suya dayanıklı akıllı saat. Bildirimleri bileğinizde görün." },
+    { "id": 3, "title": "Bluetooth Hoparlör", "category": "Elektronik", "price": 899.50, "rating": 4.2, "stock": 8,
+      "description": "Taşınabilir, IPX7 suya dayanıklı, 12 saat çalma süresine sahip güçlü ses." },
+    { "id": 4, "title": "Erkek Kot Pantolon", "category": "Giyim", "price": 749.99, "rating": 4.1, "stock": 50,
+      "description": "Slim fit kesim, esnek pamuklu kumaştan günlük kot pantolon." },
+    { "id": 5, "title": "Kadın Triko Kazak", "category": "Giyim", "price": 599.00, "rating": 4.5, "stock": 18,
+      "description": "Yumuşak dokulu, balıkçı yaka, kış ayları için sıcak tutan triko kazak." },
+    { "id": 6, "title": "Spor Ayakkabı", "category": "Giyim", "price": 1899.00, "rating": 4.7, "stock": 25,
+      "description": "Hafif tabanlı, nefes alan file yüzeyli koşu ve günlük kullanım ayakkabısı." },
+    { "id": 7, "title": "Suç ve Ceza", "category": "Kitap", "price": 145.00, "rating": 4.9, "stock": 60,
+      "description": "Dostoyevski'nin vicdan, suç ve kefaret üzerine dünya klasiği romanı." },
+    { "id": 8, "title": "Sapiens", "category": "Kitap", "price": 210.00, "rating": 4.8, "stock": 15,
+      "description": "Yuval Noah Harari'nin insan türünün kısa tarihini anlattığı popüler bilim kitabı." },
+    { "id": 9, "title": "Nemlendirici Krem", "category": "Kozmetik", "price": 329.90, "rating": 4.3, "stock": 40,
+      "description": "Tüm cilt tipleri için hyalüronik asitli, 24 saat nem sağlayan yüz kremi." },
+    { "id": 10, "title": "Parfüm 100 ml", "category": "Kozmetik", "price": 1250.00, "rating": 4.6, "stock": 5,
+      "description": "Odunsu ve baharatlı notalara sahip, kalıcı eau de parfum." },
+    { "id": 11, "title": "Filtre Kahve Makinesi", "category": "Ev ve Yaşam", "price": 1699.00, "rating": 4.4, "stock": 14,
+      "description": "Zaman ayarlı, 1.25 litre kapasiteli, sıcak tutma özellikli filtre kahve makinesi." },
+    { "id": 12, "title": "Pamuklu Nevresim Takımı", "category": "Ev ve Yaşam", "price": 899.00, "rating": 4.2, "stock": 0,
+      "description": "Çift kişilik, %100 pamuk ranforce kumaştan nevresim takımı." }
+  ]
+}
