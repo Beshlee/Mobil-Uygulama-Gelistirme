@@ -57,7 +57,7 @@ class CartScreen extends StatelessWidget {
                           child: SizedBox(
                             width: 52,
                             height: 52,
-                            child: ProductImage(category: p.category, iconSize: 26),
+                            child: ProductImage(category: p.category, icon: p.icon, iconSize: 26),
                           ),
                         ),
                         title: Text(p.title, maxLines: 1, overflow: TextOverflow.ellipsis),

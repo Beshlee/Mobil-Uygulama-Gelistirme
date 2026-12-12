@@ -1,1 +1,12 @@
 include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+  errors:
+    # Eğitim yönergesi gereği yalnızca material.dart kullanılmaktadır (ekstra paket yok).
+    # Flutter 3.47+ sürümlerinde material.dart, material_ui paketine taşındığı için
+    # "deprecated" bilgisi verir; uygulamanın çalışmasını etkilemez.
+    deprecated_member_use: ignore

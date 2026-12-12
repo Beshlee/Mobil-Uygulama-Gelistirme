@@ -9,7 +9,7 @@ dokununca detay sayfası açılır, ürünler sepete eklenip sepet ekranında y�
 
 ## Kullanılan Flutter Sürümü
 
-- Flutter **3.27** veya üzeri (Dart **3.6+**) — `flutter --version` ile kontrol edebilirsiniz.
+- **Flutter 3.50.3 (stable), Dart 3.14.3** ile geliştirilip test edilmiştir. En az Flutter 3.27 / Dart 3.6 gerekir.
 - Yalnızca `material.dart` kullanılmıştır; **ekstra paket yoktur**.
 
 ## Özellikler
@@ -54,17 +54,18 @@ test/widget_test.dart             # Model ve sepet testleri
 git clone <repo-adresi>
 cd Mobil-Uygulama-Gelistirme
 
-# 2. Android / iOS platform klasörlerini oluşturun (ilk seferde bir kez)
-flutter create . --project-name mini_katalog --platforms=android,ios
-
-# 3. Bağımlılıkları alın
+# 2. Bağımlılıkları alın
 flutter pub get
 
-# 4. Emülatörü veya cihazı bağlayıp çalıştırın
+# 3. Emülatörü veya cihazı bağlayıp çalıştırın
 flutter run
 ```
 
 Testler: `flutter test`
+
+> **Windows notu:** Android derlemesi; yolunda Türkçe karakter (ör. `Masaüstü`) olan veya OneDrive ile
+> senkronize edilen klasörlerde hata verebilir. Projeyi `C:\dev\mini_katalog` gibi bir klasörde derleyin.
+> (`android/gradle.properties` içindeki `android.overridePathCheck=true` satırı yol kontrolünü kapatır.)
 
 ## Ekran Görüntüleri
 

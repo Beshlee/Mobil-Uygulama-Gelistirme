@@ -9,6 +9,9 @@ class Product {
   final double rating;
   final int stock;
 
+  /// Ürün görselinde kullanılacak ikonun anahtarı (ör. "watch", "book").
+  final String icon;
+
   const Product({
     required this.id,
     required this.title,
@@ -17,6 +20,7 @@ class Product {
     required this.price,
     required this.rating,
     required this.stock,
+    this.icon = '',
   });
 
   factory Product.fromJson(Map<String, dynamic> json) {
@@ -28,6 +32,7 @@ class Product {
       price: (json['price'] as num).toDouble(),
       rating: (json['rating'] as num?)?.toDouble() ?? 0,
       stock: json['stock'] as int? ?? 0,
+      icon: json['icon'] as String? ?? '',
     );
   }
 
@@ -39,6 +44,7 @@ class Product {
         'price': price,
         'rating': rating,
         'stock': stock,
+        'icon': icon,
       };
 
   String get formattedPrice => '${price.toStringAsFixed(2).replaceAll('.', ',')} ₺';

@@ -29,7 +29,7 @@ class ProductCard extends StatelessWidget {
             Expanded(
               child: Hero(
                 tag: 'product-${product.id}',
-                child: ProductImage(category: product.category),
+                child: ProductImage(category: product.category, icon: product.icon),
               ),
             ),
             Padding(

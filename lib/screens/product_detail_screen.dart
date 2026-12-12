@@ -31,7 +31,7 @@ class ProductDetailScreen extends StatelessWidget {
               aspectRatio: 1.3,
               child: Hero(
                 tag: 'product-${product.id}',
-                child: ProductImage(category: product.category, iconSize: 96),
+                child: ProductImage(category: product.category, icon: product.icon, iconSize: 96),
               ),
             ),
           ),
